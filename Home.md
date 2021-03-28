@@ -17,7 +17,9 @@ The intent of this project is to build a custom linux distribution for Raspberry
 # New Content
 
 # Shared Material 
-
+[OpenCV in Buildroot](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/OpenCV-in-Buildroot)
+[Buildroot Wifi Configuration](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Wifi-Configuration)
+[MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
 # Source Code Organization
 
 # Group Overview
