@@ -15,3 +15,7 @@ This page outlines the major project milestones within three separate sprints. E
 | :---             |     :---:          |  :---:   | :---          |
 | Sprint 1         | :x:                |  JAbbott | [Link]() |
 | Sprint 1         | :x:                | JAbbott  | [Link]() |
+| Sprint 2         | :x:                |  JAbbott | [Link]() |
+| Sprint 2         | :x:                | JAbbott  | [Link]() |
+| Sprint 3         | :x:                |  JAbbott | [Link]() |
+| Sprint 3         | :x:                | JAbbott  | [Link]() |
