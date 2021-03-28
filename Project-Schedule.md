@@ -1,6 +1,6 @@
-Status Icons
+This page outlines the major project milestones within three separate sprints. Each sprint contains a number of subtasks also cataloged in the project timeline. 
 
-
+##Status Icons 
 
 :x: Not started (Issue should include DoD)
 
