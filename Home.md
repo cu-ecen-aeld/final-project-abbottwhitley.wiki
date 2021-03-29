@@ -51,8 +51,9 @@ The following shared class resource will be harnessed to help with development.
 
 [MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
 # Source Code Organization
-Buildroot source repository [Main Project Overview repo]
-Application software (scripts, client/server communication, and OpenCV) [Secondary Repo]
+[Buildroot source repository](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
+
+Application software (scripts, client/server communication, and OpenCV) [Require second repo]
 
 # Group Overview
 N/A
