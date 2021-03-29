@@ -48,6 +48,6 @@ N/A
 Julian Abbott-Whitley
 
 # Schedule Page
-
+[Project Schedule Page](https://github.com/cu-ecen-5013/final-project-abbottwhitley/wiki/Project-Schedule)
 
 
