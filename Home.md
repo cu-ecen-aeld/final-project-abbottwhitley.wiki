@@ -5,9 +5,9 @@ The intent of this project is to build a custom Linux distribution for Raspberry
 This project will incorporate buildroot as the primary target build system
 
 # Hardware Platform
-[Raspberry Pi 4 (Client/Camera Module)](https://www.amazon.com/Vilros-Raspberry-Complete-Transparent-Cooled/dp/B07VFCB192/ref=sr_1_2_sspa?keywords=raspberry+pi+4+kit&qid=1579180424&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzSFBNSEFDUDVRUVVRJmVuY3J5cHRlZElkPUEwMjA5NDY5RkkxVTAzREpTNkZJJmVuY3J5cHRlZEFkSWQ9QTA4NDMxNjM5N1hFQUZUM0s2WVgmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
+[Raspberry Pi 4: System Client/Camera Module](https://www.amazon.com/Vilros-Raspberry-Complete-Transparent-Cooled/dp/B07VFCB192/ref=sr_1_2_sspa?keywords=raspberry+pi+4+kit&qid=1579180424&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzSFBNSEFDUDVRUVVRJmVuY3J5cHRlZElkPUEwMjA5NDY5RkkxVTAzREpTNkZJJmVuY3J5cHRlZEFkSWQ9QTA4NDMxNjM5N1hFQUZUM0s2WVgmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
 
-[Raspberry Pi 3 Model B+ (Server)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
+[Raspberry Pi 3 Model B+: System Server Module](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
 
 [LABISTS Raspberry Pi 1080P 5 MP Camera Module](https://www.amazon.com/LABISTS-Raspberry-Camera-Module-OV5647/dp/B084X8MZ9J)
 # Open Source Projects Used
