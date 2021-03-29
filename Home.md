@@ -24,6 +24,10 @@ This project will incorporate buildroot as the primary target build system
 * Time related functions
 
 # New Content
+Setting up Buildroot for Raspberrypi 3 and 4
+Peripheral interface (Camera Module)
+Object Detection and Image processing using OpenCV
+MQTT client-server communication 
 
 # Shared Material 
 The following shared class resource will be harnessed to help with development.
@@ -34,10 +38,14 @@ The following shared class resource will be harnessed to help with development.
 
 [MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
 # Source Code Organization
+Buildroot source repository [Main Project Overview repo]
+Application software (scripts, client/server communication, and OpenCV) [Secondary Repo]
 
 # Group Overview
+N/A
 
 # Team Project Members
+Julian Abbott-Whitley
 
 # Schedule Page
 
