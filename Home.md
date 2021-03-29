@@ -45,13 +45,13 @@ MQTT client-server communication
 # Shared Material 
 The following shared class resource will be harnessed to help with development.
 
-Modified Buildroot build.sh, save_config.sh, and shared.sh scripts
+* Modified Buildroot build.sh, save_config.sh, and shared.sh scripts
  
-[OpenCV in Buildroot](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/OpenCV-in-Buildroot)
+* [OpenCV in Buildroot](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/OpenCV-in-Buildroot)
 
-[Buildroot Wifi Configuration](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Wifi-Configuration)
+* [Buildroot Wifi Configuration](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Wifi-Configuration)
 
-[MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
+* [MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
 # Source Code Organization
 [Buildroot source repository](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
 
