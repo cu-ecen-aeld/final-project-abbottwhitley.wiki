@@ -45,6 +45,8 @@ MQTT client-server communication
 # Shared Material 
 The following shared class resource will be harnessed to help with development.
 
+Modified Buildroot build.sh, save_config.sh, and shared.sh scripts
+ 
 [OpenCV in Buildroot](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/OpenCV-in-Buildroot)
 
 [Buildroot Wifi Configuration](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Wifi-Configuration)
