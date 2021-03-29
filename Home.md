@@ -33,8 +33,13 @@ This project will incorporate buildroot as the primary target build system
 
 # New Content
 Setting up Buildroot for Raspberrypi 3 and 4
+
+Addition of custom SW packages to buildroot
+
 Peripheral interface (Camera Module)
+
 Object Detection and Image processing using OpenCV
+
 MQTT client-server communication 
 
 # Shared Material 
