@@ -53,7 +53,7 @@ The following shared class resource will be harnessed to help with development.
 # Source Code Organization
 [Buildroot source repository](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
 
-Application software (scripts, client/server communication, and OpenCV) [Require second repo]
+[Application software (scripts, client/server communication, and OpenCV)]() [Require second repo]
 
 # Group Overview
 N/A
