@@ -11,11 +11,11 @@ This page outlines the major project milestones within three separate sprints. E
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-| Target Milestone | Status             | Owner    | Issue Link    |
-| :---             |     :---:          |  :---:   | :---          |
-| Sprint 1         | :x:                |  JAbbott | [Link]() |
-| Sprint 1         | :x:                | JAbbott  | [Link]() |
-| Sprint 2         | :x:                |  JAbbott | [Link]() |
-| Sprint 2         | :x:                | JAbbott  | [Link]() |
-| Sprint 3         | :x:                |  JAbbott | [Link]() |
-| Sprint 3         | :x:                | JAbbott  | [Link]() |
+| Target Milestone |Task                   | Status              | Owner    | Issue Link    |
+| :---             |:---                   | :---:               |  :---:   | :---          |
+| Sprint 1         |Interface Camera Module| :x:                 |  JAbbott | [Link]()      |
+| Sprint 1         |OpenCV Test Setup      | :x:                 |  JAbbott | [Link]()      |
+| Sprint 1         |Initial socket development and ping test     | :x:                 |  JAbbott | [Link]()      |
+| Sprint 1         |Buildroot Environment setup (MQTT, WIFI, and OpenCV) | :x:                 |  JAbbott | [Link]()      |
+| Sprint 2         |Task1                  | :x:                 |  JAbbott | [Link]()      |
+| Sprint 3         |Task1                  | :x:                 |  JAbbott | [Link]()      |
