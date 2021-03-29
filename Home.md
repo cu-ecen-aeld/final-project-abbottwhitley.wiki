@@ -18,11 +18,8 @@ This project will incorporate buildroot as the primary target build system
 
 [MQTT version 5.0/3.1.1 client class](https://pypi.org/project/paho-mqtt/)
 
-[Raspberry Pi Application Software for Camera Module](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
-* raspistill
-* raspivid
-* raspiyuv 
-* raspividyuv
+[Raspberry Pi Driver for Camera Module](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
+
 
 # Previously Discussed Content
 ### Development and cross compilation of a custom Linux distribution using Buildroot
