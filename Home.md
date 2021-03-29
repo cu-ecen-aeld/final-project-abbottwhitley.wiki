@@ -14,14 +14,14 @@ This project will incorporate buildroot as the primary target build system
 [OpenCV](https://opencv.org/)
 
 # Previously Discussed Content
-### Development of custom Linux distribution using Buildroot
+### Development and cross compilation of a custom Linux distribution using Buildroot
 ### System Programming Concepts
-* Fil I/O
+* File I/O
 * Processes and Daemons
 * Inter-Process Communication (IPC) Mechanisms
-* Interrupts
-* Threading
-
+* Signals and Interrupts 
+* Threading & Synchronization
+* Time related functions
 
 # New Content
 
