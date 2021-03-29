@@ -12,7 +12,7 @@ This project will incorporate buildroot as the primary target build system
 [LABISTS Raspberry Pi 1080P 5 MP Camera Module](https://www.amazon.com/LABISTS-Raspberry-Camera-Module-OV5647/dp/B084X8MZ9J)
 # Open Source Projects Used
 [OpenCV](https://opencv.org/)
-Opencv-home-cam
+
 # Previously Discussed Content
 
 # New Content
