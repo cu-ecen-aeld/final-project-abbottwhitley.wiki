@@ -3,7 +3,7 @@ The intent of this project is to build a custom Linux distribution for Raspberry
 
 ## System Block Diagram
 
-![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/main/images/AESD_FinalProject_BlockDiagram.png)
+![](images/AESD_FinalProject_BlockDiagram.png)
 
 # Target Build System
 This project will incorporate buildroot as the primary target build system
