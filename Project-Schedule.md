@@ -13,8 +13,11 @@ This page outlines the major project milestones within three separate sprints. E
 ## Project Backlog
 |Target Milestone|Task|Status|Owner|Issue Link|
 |:---|:---|:---:|:---:|:---|
+|Sprint 1|Buildroot Environment setup|:heavy_check_mark:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/5)|
+|Sprint 1|Buildroot Environment setup (WiFi)|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/6)|
 |Sprint 1|Interface Camera Module| :heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/2)|
-|Sprint 1|Buildroot Environment setup (MQTT, WiFi, and OpenCV)|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/3)|
+|Sprint 1|Buildroot Environment setup (OpenCV)|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/7)|
+|Sprint 1|Buildroot Environment setup (MQTT)|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/3)|
 |Sprint 1|Initial socket development and ping test|:x:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/issues/4)|
 |Sprint 1|OpenCV Test Setup| :x:|JAbbott |[Link]()|
 |Sprint 2|OpenCV Object Detection development| :x:|JAbbott|[Link]()|
