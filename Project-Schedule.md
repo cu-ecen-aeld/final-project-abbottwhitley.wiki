@@ -12,7 +12,7 @@ This page outlines high level overview of the major project milestones within th
 
 ## Project Backlog
 |Target Milestone|Task|Status|Owner|
-|:---|:---|:---:|:---:|:---|
+|:---|:---|:---:|:---:|
 |Sprint 1|Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|
 |Sprint 2|Application Development|:heavy_plus_sign:|JAbbott |
 |Sprint 3|System Integration|:x:|JAbbott|
