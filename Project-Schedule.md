@@ -1,4 +1,4 @@
-This page outlines the major project milestones within three separate sprints. Each sprint contains a number of subtasks also cataloged in the project timeline. 
+This page outlines the major project milestones within three separate sprints. Subtasks and specific details for each Milestone can be found at [THIS GITHUB PROJECT PAGE](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1).  
 
 ## Status Icons 
 
