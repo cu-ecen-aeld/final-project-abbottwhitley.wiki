@@ -11,8 +11,8 @@ This page outlines high level overview of the major project milestones within th
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-|Target Milestone|Task|Status|Owner|
-|:---|:---|:---:|:---:|
-|Sprint 1|Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|
-|Sprint 2|Application Development|:heavy_plus_sign:|JAbbott |
-|Sprint 3|System Integration|:x:|JAbbott|
+|Target Milestone|Task|Status|Owner|Project Page Link|
+|:---|:---|:---:|:---:|:---:|
+|Sprint 1|Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1)|
+|Sprint 2|Application Development|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1)|
+|Sprint 3|System Integration|:x:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1)|
