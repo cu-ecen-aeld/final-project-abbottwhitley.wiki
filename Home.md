@@ -54,11 +54,11 @@ The following shared class resource will be harnessed to help with development.
 
 * [MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
 # Source Code Organization
-[Buildroot source repository (Server)](https://github.com/cu-ecen-5013/opencv-monitoring-system)
+[Buildroot source repository (Server)](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
 
 [Buildroot source repository (Client)](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
 
-[Application software (scripts, client/server communication, and OpenCV)](https://github.com/cu-ecen-5013/assignment-3-abbottwhitley) 
+[Application software (OpenCV Application code, client/server app, and scripts)](https://github.com/cu-ecen-5013/opencv-monitoring-system) 
 
 # Group Overview
 N/A
