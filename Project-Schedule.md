@@ -1,4 +1,4 @@
-This page outlines high level overview of the major project milestones within three separate sprints. Milestone subtasks and task specific details can be found at [THIS GITHUB PROJECT PAGE](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1).  
+This page outlines a high level overview of the major project milestones within three separate sprints. Issues associated with each milestone (i.e. sprint) can be found at the associated Milestone link noted in the table below, ([also available here](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestones)). Complete management of subtasks for each milestone and task specific details can be found at [THIS GITHUB PROJECT PAGE](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1).  
 
 ## Status Icons 
 
@@ -13,6 +13,6 @@ This page outlines high level overview of the major project milestones within th
 ## Project Backlog
 |Target Milestone|Task|Status|Owner|Project Page Link|
 |:---|:---|:---:|:---:|:---:|
-|Sprint 1|Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1)|
-|Sprint 2|Application Development|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1)|
-|Sprint 3|System Integration|:x:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/projects/1)|
+|Sprint 1|Application Testing and Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/1)|
+|Sprint 2|OpenCV Application Development, Video Web Streaming, and MQTT|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/2)|
+|Sprint 3|System Integration, Final Application Closeouts, Cleanup, and Punchlist items|:heavy_plus_sign:|JAbbott|[Link](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3)|
