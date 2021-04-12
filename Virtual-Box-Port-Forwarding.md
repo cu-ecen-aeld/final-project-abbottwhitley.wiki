@@ -1,4 +1,4 @@
-
+Quick reference for setting up port forwarding rules with Virtual Box. Needed this functionality when testing video stream from Raspberry PI WebCam to development environment as opposed to a second RPI.
 
 
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/VB_NetAdapter.PNG)
