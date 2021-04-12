@@ -1,12 +1,11 @@
-## Get OpenCV Version
-_abbottjc@abbottjc-VirtualBox:~_$ pkg-config --modversion opencv
+### Get OpenCV Version
+abbottjc@abbottjc-VirtualBox:~$ pkg-config --modversion opencv
 3.4.13
 
-## Install opencv
+### Install opencv
 https://learnopencv.com/install-opencv3-on-ubuntu/
 
-
-
+Error obtaining opencv in pkg-config search path
 abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv/samples/cpp/example_cmake$ pkg-config --cflags opencv
 Package opencv was not found in the pkg-config search path.
 Perhaps you should add the directory containing `opencv.pc'
@@ -15,7 +14,7 @@ No package 'opencv' found
 https://stackoverflow.com/questions/15320267/package-opencv-was-not-found-in-the-pkg-config-search-path
 
 
-Need to add opencv.pc to the PKG_CONFIG_PATH environment variable
+### Need to add opencv.pc to the PKG_CONFIG_PATH environment variable
 https://askubuntu.com/questions/210210/pkg-config-path-environment-variable
 abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv$ find -name opencv.pc
 ./build/unix-install/opencv.pc
