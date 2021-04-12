@@ -5,7 +5,7 @@ abbottjc@abbottjc-VirtualBox:~$ pkg-config --modversion opencv
 ### Install opencv
 https://learnopencv.com/install-opencv3-on-ubuntu/
 
-Error obtaining opencv in pkg-config search path
+### Error obtaining opencv in pkg-config search path
 abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv/samples/cpp/example_cmake$ pkg-config --cflags opencv
 Package opencv was not found in the pkg-config search path.
 Perhaps you should add the directory containing `opencv.pc'
@@ -14,7 +14,7 @@ No package 'opencv' found
 https://stackoverflow.com/questions/15320267/package-opencv-was-not-found-in-the-pkg-config-search-path
 
 
-### Need to add opencv.pc to the PKG_CONFIG_PATH environment variable
+**Need to add opencv.pc to the PKG_CONFIG_PATH environment variable**
 https://askubuntu.com/questions/210210/pkg-config-path-environment-variable
 abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv$ find -name opencv.pc
 ./build/unix-install/opencv.pc
@@ -22,11 +22,11 @@ abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv$ find -name opencv.pc
 $ OPENCV_PC=/home/abbottjc/CU_Boulder/opencv/build/unix-install/
 $ export PKG_CONFIG_PATH=$OPENCV_PC
 
-Also had issues finding the libopencv_highgui.so.3.4 lib
+### Also had issues finding the libopencv_highgui.so.3.4 lib
 abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv/samples/cpp/example_cmake$ ./opencv_example
 ./opencv_example: error while loading shared libraries: libopencv_highgui.so.3.4: cannot open shared object file: No such file or directory
 
-Need to add libopencv_highgui.so.3.4 to the LD_LIBRARY_PATH environment variable
+**Need to add libopencv_highgui.so.3.4 to the LD_LIBRARY_PATH environment variable**
 https://stackoverflow.com/questions/61624400/libopencv-highgui-so-3-4-cannot-open-shared-object-file-no-such-file-or-direct
 abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv$ find -name libopencv_highgui.so.3.4
 ./build/lib/libopencv_highgui.so.3.4
@@ -44,7 +44,7 @@ abbottjc@abbottjc-VirtualBox:~/CU_Boulder/opencv$ pkg-config --libs opencv
 
 
 
-Cmake Issues
+### Cmake Issues
 
 CMake Error at CMakeLists.txt:10 (find_package):
   By not providing "FindOpenCV.cmake" in CMAKE_MODULE_PATH this project has
@@ -62,7 +62,7 @@ CMake Error at CMakeLists.txt:10 (find_package):
   provides a separate development package or SDK, be sure it has been
   installed.
 
-Had to set the OpenCV_DIR Environment variable
+**Had to set the OpenCV_DIR Environment variable**
 export OpenCV_DIR=/home/abbottjc/CU_Boulder/opencv/build
 https://stackoverflow.com/questions/8711109/could-not-find-module-findopencv-cmake-error-in-configuration-process
 
