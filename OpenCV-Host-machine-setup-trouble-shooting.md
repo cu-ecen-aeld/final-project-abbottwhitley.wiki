@@ -1,5 +1,5 @@
 ## Get OpenCV Version
-**abbottjc@abbottjc-VirtualBox:~**$ pkg-config --modversion opencv
+_abbottjc@abbottjc-VirtualBox:~_$ pkg-config --modversion opencv
 3.4.13
 
 ## Install opencv
