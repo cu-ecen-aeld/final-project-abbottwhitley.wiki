@@ -1,12 +1,8 @@
-
-Saturday, April 3, 2021
-12:41 PM
-
-Get OpenCV Version
+## Get OpenCV Version
 abbottjc@abbottjc-VirtualBox:~$ pkg-config --modversion opencv
 3.4.13
 
-Install opencv
+## Install opencv
 https://learnopencv.com/install-opencv3-on-ubuntu/
 
 
