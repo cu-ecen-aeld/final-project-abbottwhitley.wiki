@@ -14,20 +14,20 @@ The video demonstrates:
 My most difficult challenge when implementing this project were:
 
 * Managing a Buildroot development environment
-    * Cleaning the buildroot target directory:
-      ```$ rm -rf output/target
-
-      $ find output/ -name ".stamp_target_installed" |xargs rm -rf```
-
-
-
+    * Cleaning the buildroot target directory (not recommended):
+      ```
+      $ rm -rf output/target
+      $ find output/ -name ".stamp_target_installed" |xargs rm -rf 
+      ```
 [https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot](https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot)
-* Adding packages to Buildroot
+    * Unintended result: Select libraries weren't included in consecutive rebuilds 
+
+* Adding packages and dependencies to Buildroot
     * OpenCV Libraries and Dependencies
     * libgtk2
+
 * Connecting and mapping device drivers to Virtual Box
-* Challenge 2
-* ...
+
 
 # Lessons Learned
 The most important topics I learned from this project were:
