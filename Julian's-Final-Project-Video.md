@@ -19,7 +19,7 @@ My most difficult challenge when implementing this project were:
       $ rm -rf output/target
       $ find output/ -name ".stamp_target_installed" |xargs rm -rf 
       ```
-[https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot](https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot)
+      [https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot](https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot)
     * Unintended result: Select libraries weren't included in consecutive rebuilds 
 
 * Adding packages and dependencies to Buildroot
