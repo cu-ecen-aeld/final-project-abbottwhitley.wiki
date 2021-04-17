@@ -13,7 +13,19 @@ The video demonstrates:
 # Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
+* Managing a Buildroot development environment
+    * Cleaning the buildroot target directory:
+      ```$ rm -rf output/target
+
+      $ find output/ -name ".stamp_target_installed" |xargs rm -rf```
+
+
+
+[https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot](https://stackoverflow.com/questions/47320800/how-to-clean-only-target-in-buildroot)
+* Adding packages to Buildroot
+    * OpenCV Libraries and Dependencies
+    * libgtk2
+* Connecting and mapping device drivers to Virtual Box
 * Challenge 2
 * ...
 
