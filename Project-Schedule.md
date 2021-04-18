@@ -11,7 +11,7 @@ This page outlines a high level overview of the major project milestones within 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-|Target Milestone|Task|Status|Owner|Milestone Link (Open Issues)|Milestone Link (Closed Issues)|
+|Target Milestone|Task|Status|Owner|Milestone (Open Issues)|Milestone (Closed Issues)|
 |:---|:---|:---:|:---:|:---:|:---:|
 |Sprint 1|Application Testing and Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|[Sprint 1 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/1)|[Sprint 1 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/1?closed=1)|
 |Sprint 2|OpenCV Application Development, Video Web Streaming, and MQTT|:heavy_plus_sign:|JAbbott|[Sprint 2 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/2)|[Sprint 2 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/2?closed=1)|
