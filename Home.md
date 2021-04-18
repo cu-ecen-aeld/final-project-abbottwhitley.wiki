@@ -5,6 +5,10 @@ The intent of this project is to build a custom Linux distribution for Raspberry
 
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg)
 
+## Camera Module S/W Operation
+
+![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/CameraModule.jpeg)
+
 # Target Build System
 This project will incorporate buildroot as the primary target build system
 
