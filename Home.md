@@ -2,8 +2,8 @@
 The intent of this project is to build a custom Linux distribution for Raspberry Pi 3 Model B+ and Raspberry Pi 4 using buildroot. The hardware implementation will incorporate a LABISTS Raspberry Pi 1080P 5 MP Camera Module with custom application software built on top of OpenCV for object detection in a home monitoring system. OpenCV will be utilized to determine when a person (or animal) enters a room, at which point the system will start video recording. Surveillance of the room will then continue until the object identified is no longer visible in the capture. This capability will provide additional functionality beyond that of a simple motion detector in that it will continue recording while the identified person remains in the room. Video captures will then be transmitted to a separate device for storage and playback.
 
 ## System Block Diagram
-
-![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg)
+[![image-text](https://some.site/your-image.jpg)](https://some.site/your-link.html)
+[![text](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg)](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg)
 
 ## Camera Module S/W Operation
 
