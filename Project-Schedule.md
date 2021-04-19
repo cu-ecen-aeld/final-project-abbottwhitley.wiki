@@ -18,4 +18,5 @@ This page outlines a high level overview of the major project milestones within 
 |Sprint 3|System Integration, and application cleanup|:heavy_plus_sign:|JAbbott|[Sprint 3 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3)|[Sprint 3 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3?closed=1)|
 |Sprint 4|Project Close out steps, final application cleanup requirements, and punch list items|:heavy_plus_sign:|JAbbott|[Sprint 4 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/4)|[Sprint 4 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/4?closed=1)|
 
-## Project Overview
+## Summary of Closed Items
+![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint1.PNG)
