@@ -23,6 +23,7 @@ This page outlines a high level overview of the major project milestones within 
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint1.PNG)
 ### Sprint 2
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint2.PNG)
-### Sprint 3 (Closed issues)
+### Sprint 3
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint3closed.PNG)
-### Sprint 3 (Open Items)
+### Sprint 4
+![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint4.PNG)
