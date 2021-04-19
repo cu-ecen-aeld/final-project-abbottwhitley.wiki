@@ -19,6 +19,10 @@ This page outlines a high level overview of the major project milestones within 
 |Sprint 4|Project Close out steps, final application cleanup requirements, and punch list items|:heavy_plus_sign:|JAbbott|[Sprint 4 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/4)|[Sprint 4 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/4?closed=1)|
 
 ## Summary of Closed Items
+### Sprint 1
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint1.PNG)
+### Sprint 2
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint2.PNG)
+### Sprint 3 (Closed issues)
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint3_closed.PNG)
+### Sprint 3 (Open Items)
