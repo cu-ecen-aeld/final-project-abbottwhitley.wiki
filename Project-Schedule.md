@@ -10,9 +10,12 @@ This page outlines a high level overview of the major project milestones within 
 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
-## Project Backlog
+## Project Overview
 |Target Milestone|Task|Status|Owner|Milestone (Open Issues)|Milestone (Closed Issues)|
 |:---|:---|:---:|:---:|:---:|:---:|
 |Sprint 1|Application Testing and Innitial Buildroot Environment setup (Server/Client)|:heavy_check_mark:|JAbbott|[Sprint 1 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/1)|[Sprint 1 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/1?closed=1)|
 |Sprint 2|OpenCV Application Development, Video Web Streaming, and MQTT|:heavy_check_mark:|JAbbott|[Sprint 2 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/2)|[Sprint 2 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/2?closed=1)|
-|Sprint 3|System Integration, Final Application Closeouts, Cleanup, and Punchlist items|:heavy_plus_sign:|JAbbott|[Sprint 3 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3)|[Sprint 3 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3?closed=1)|
+|Sprint 3|System Integration, and application cleanup|:heavy_plus_sign:|JAbbott|[Sprint 3 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3)|[Sprint 3 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/3?closed=1)|
+|Sprint 4|Project Close out steps, final application closeout requirements, and punchlist items|:heavy_plus_sign:|JAbbott|[Sprint 4 Open Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/4)|[Sprint 4 Closed Issues](https://github.com/cu-ecen-5013/final-project-abbottwhitley/milestone/4?closed=1)|
+
+## Project Overview
