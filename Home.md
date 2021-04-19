@@ -3,7 +3,7 @@ The intent of this project is to build a custom Linux distribution for Raspberry
 
 ## System Block Diagram
 
-![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg)
+![https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/SystemOverview.jpeg)
 
 ## Camera Module S/W Operation
 
