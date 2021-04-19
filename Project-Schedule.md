@@ -20,3 +20,5 @@ This page outlines a high level overview of the major project milestones within 
 
 ## Summary of Closed Items
 ![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint1.PNG)
+![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint2.PNG)
+![](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/Sprint3_closed.PNG)
