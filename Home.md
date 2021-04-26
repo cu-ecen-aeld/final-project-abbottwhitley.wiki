@@ -63,8 +63,6 @@ The following shared class resource will be harnessed to help with development.
 
 [Application software (OpenCV Application code, Video server application, and scripts)](https://github.com/cu-ecen-5013/opencv-monitoring-system) 
 
-# Group Overview
-N/A
 
 # Team Project Members
 Julian Abbott-Whitley
