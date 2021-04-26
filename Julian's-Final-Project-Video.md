@@ -30,6 +30,9 @@ Below are some of the more challenging road blocks that were encountered through
 
 * OpenCV Application Development
     * Multi-thread application development
+    * IPC using stream socket
+    * Working with the OpenCV API
+    * Working with large data sets (image and video frames) 
    
 * GUI interface development
     * Socket communication between C/C++ video server and Python/HTML client
