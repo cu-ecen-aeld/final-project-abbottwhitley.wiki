@@ -28,6 +28,12 @@ Below are some of the more challenging road blocks that were encountered through
     * OpenCV Libraries and Dependencies
     * libgtk2
 
+* OpenCV Application Development
+    * Multi-thread application development
+   
+* GUI interface development
+    * Socket communication between C/C++ video server and Python/HTML client
+    
 * Connecting and mapping device drivers to Virtual Box
     Had issues connecting the Webcam to virtual box initially but eventually this turned into a fairly seamless effort. 
 
@@ -44,5 +50,6 @@ This project provided a great opportunity to reinforce and expand upon topics st
     * Image Data transfer 
     * SIGPIPE
     * Polling
-    
-* 
+
+* SIGNALS
+*Time related functions
