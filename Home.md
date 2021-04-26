@@ -36,15 +36,16 @@ This project will incorporate buildroot as the primary target build system
 * Time related functions
 
 # New Content
-Setting up Buildroot for Raspberrypi 3 and 4
+Setting up Buildroot for Raspberrypi 4
 
-Addition of custom SW packages to buildroot
+Buildroot WiFi connectivity and networking
+
+Addition of custom SW packages to Buildroot
 
 Peripheral interface (Camera Module)
 
 Object Detection and Image processing using OpenCV
 
-MQTT client-server communication 
 
 # Shared Material 
 The following shared class resource will be harnessed to help with development.
@@ -56,12 +57,11 @@ The following shared class resource will be harnessed to help with development.
 * [Buildroot Wifi Configuration](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Wifi-Configuration)
 
 * [MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
+
 # Source Code Organization
-[Buildroot source repository (Server)](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
+[Buildroot source repository](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
 
-[Buildroot source repository (Client)](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
-
-[Application software (OpenCV Application code, client/server app, and scripts)](https://github.com/cu-ecen-5013/opencv-monitoring-system) 
+[Application software (OpenCV Application code, Video server application, and scripts)](https://github.com/cu-ecen-5013/opencv-monitoring-system) 
 
 # Group Overview
 N/A
