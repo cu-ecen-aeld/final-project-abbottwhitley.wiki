@@ -11,10 +11,12 @@ The video demonstrates:
 * Item c
 
 # Challenges
-My most difficult challenge when implementing this project were:
+Below are some of the more challenging road blocks that were encountered through out this project.
 
-* Managing a Buildroot development environment
-    * Cleaning the buildroot target directory (not recommended):
+### Buildroot development environment
+* Managing and rebuilding Buildroot
+  * Cleaning the buildroot target directory (not recommended):
+
       ```
       $ rm -rf output/target
       $ find output/ -name ".stamp_target_installed" |xargs rm -rf 
@@ -27,11 +29,20 @@ My most difficult challenge when implementing this project were:
     * libgtk2
 
 * Connecting and mapping device drivers to Virtual Box
-
+    Had issues connecting the Webcam to virtual box initially but eventually this turned into a fairly seamless effort. 
 
 # Lessons Learned
-The most important topics I learned from this project were:
+This project provided a great opportunity to reinforce and expand upon topics studied throughout this semester while taking opportunities to incorporate some new topics. The list below summarizes some of the major topics that were utilized throughout this final project.   
 
-* Lesson 1
-* Lesson 2
-* ...
+* Additional experience working with Buildroot and managing packages
+* Threads:
+  * Multi-Threaded application development
+
+* Sockets:
+  * Work managing multiple connections
+  * Management of communication between processes
+    * Image Data transfer 
+    * SIGPIPE
+    * Polling
+    
+* 
