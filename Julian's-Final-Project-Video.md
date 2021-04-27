@@ -62,4 +62,4 @@ Below are some of the more challenging road blocks that were encountered through
     * Polling
 
 * SIGNALS
-*Time related functions
+* Time related functions
