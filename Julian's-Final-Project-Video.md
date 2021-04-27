@@ -6,6 +6,7 @@ This page provide's an overview of Julian's contribution to the AESD Final Proje
 See <TODO: insert link to video>
 
 This video will discuss both the system level design as well as some detail specific aspects of the software application. 
+
 Topics covered:
 * System hardware and software overview
 * Discussion of OpenCV multi-threaded video streaming application development 
