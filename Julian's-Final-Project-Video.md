@@ -50,7 +50,7 @@ Below are some of the more challenging road blocks that were encountered through
     Had issues connecting the Webcam to virtual box initially but eventually this turned into a fairly seamless effort. 
 
 # Lessons Learned
-This project provided a great opportunity to reinforce and expand upon topics studied throughout the course of this semester while taking opportunities to incorporate some new topics. The list below summarizes some of the major areas of emphasis in this final project.   
+> This project provided a great opportunity to reinforce and expand upon topics studied throughout the course of this semester while taking opportunities to incorporate some new topics. The list below summarizes some of the major areas of emphasis in this final project.   
 
 * Additional experience working with Buildroot and managing packages
 * Threads:
