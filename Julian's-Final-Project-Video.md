@@ -33,10 +33,11 @@ Below are some of the more challenging road blocks that were encountered through
 
 > Working with the OpenCV library presented several additional challenges. 
 
-    * Multi-thread application development
-    * IPC using stream socket
-    * Working with the OpenCV API
-    * Working with large data sets (image and video frames) 
+
+* Multi-thread application development
+* IPC using stream socket
+* Working with the OpenCV API
+* Working with large data sets (image and video frames) 
    
 ### GUI interface development
 
@@ -46,8 +47,6 @@ Below are some of the more challenging road blocks that were encountered through
 * Python and Flask
 * HTML, Java Script, and JQuery
     
-* Connecting and mapping device drivers to Virtual Box
-    Had issues connecting the Webcam to virtual box initially but eventually this turned into a fairly seamless effort. 
 
 # Lessons Learned
 > This project provided a great opportunity to reinforce and expand upon topics studied throughout the course of this semester while taking opportunities to incorporate some new topics. The list below summarizes some of the major areas of emphasis in this final project.   
