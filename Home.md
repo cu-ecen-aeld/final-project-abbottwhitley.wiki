@@ -2,7 +2,7 @@
 The intent of this project is to build a custom Linux distribution for Raspberry using Buildroot that will interface with a Webcam to create a simple home surveillance system. The hardware implementation will consist of 2 Raspberry PIs (Model 4B)  and a Logitech C270 HD Webcam. Custom application software built on top of OpenCV will be used for Face Detection in a home monitoring system to identify individuals in the video feed. OpenCV will be utilized to determine when a person enters a room, at which point the system will start the video recording. Surveillance of the room will then continue until the individual identified is no longer visible in the capture, at which point a ten second timer will be set to end the video recording if a person is not detected before the timer expires. This capability will provide additional functionality beyond that of a simple motion detector in that it will continue recording while the identified person remains in the room. 
 
 ## System Block Diagram
-[![text](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20H_W%20System%20Overview.jpeg)](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20H_W%20System%20Overview.jpeg)
+[![text](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20H_W%20System%20Overview.pdf)](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20H_W%20System%20Overview.pdf)
 
 ## Camera Module S/W Operation
 
