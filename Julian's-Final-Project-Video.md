@@ -38,6 +38,7 @@ Below are some of the more challenging road blocks that were encountered through
 * IPC using stream socket
 * Working with the OpenCV API
 * Working with large data sets (image and video frames) 
+* Data transfer of large data sets over IPC
    
 ### GUI interface development
 
