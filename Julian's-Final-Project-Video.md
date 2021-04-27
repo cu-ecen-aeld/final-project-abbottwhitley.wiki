@@ -5,10 +5,13 @@ This page provide's an overview of Julian's contribution to the AESD Final Proje
 
 See <TODO: insert link to video>
 
-The video demonstrates:
-* Item a
-* Item b
-* Item c
+This video will discuss both the system level design as well as some detail specific aspects of the software application. 
+Topics covered:
+* System hardware and software overview
+* Discussion of OpenCV multi-threaded video streaming application development 
+* Python / Flask Web Server
+* Use of OpenCV Face detection for control of video recording
+* Graphical User Interface and General operation of the OpenCV home monitoring system
 
 # Challenges
 Below are some of the more challenging road blocks that were encountered through out this project.
