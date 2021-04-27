@@ -20,8 +20,6 @@ This project will incorporate buildroot as the primary target build system
 # Open Source Projects Used
 [OpenCV](https://opencv.org/)
 
-[MQTT version 5.0/3.1.1 client class](https://pypi.org/project/paho-mqtt/)
-
 [Raspberry Pi Driver for Camera Module](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
 
 
@@ -55,8 +53,6 @@ The following shared class resource will be harnessed to help with development.
 * [OpenCV in Buildroot](https://github.com/cu-ecen-5013/final-project-chwe3468/wiki/OpenCV-in-Buildroot)
 
 * [Buildroot Wifi Configuration](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Wifi-Configuration)
-
-* [MQTT Python Example](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/MQTT-Python-Example)
 
 # Source Code Organization
 [Buildroot source repository](https://github.com/cu-ecen-5013/final-project-abbottwhitley)
