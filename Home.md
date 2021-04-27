@@ -5,7 +5,7 @@ The intent of this project is to build a custom Linux distribution for Raspberry
 
 [![text](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20H_W%20System%20Overview.jpeg)](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20H_W%20System%20Overview.jpeg)
 
-[![text](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20S_W%20System%20Overview.jpeg)](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20S_W%20System%20Overview.jpeg)
+[![text](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20S_W%20System_Overview.jpeg)](https://github.com/cu-ecen-5013/final-project-abbottwhitley/blob/master/images/AESD%20Spring%202021%20-%20S_W%20System_Overview.jpeg)
 
 
 # Target Build System
