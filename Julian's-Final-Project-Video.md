@@ -53,9 +53,7 @@ Below are some of the more challenging road blocks that were encountered through
 > This project provided a great opportunity to reinforce and expand upon topics studied throughout the course of this semester while taking opportunities to incorporate some new topics. The list below summarizes some of the major areas of emphasis in this final project.   
 
 * Additional experience working with Buildroot and managing packages
-* Threads:
-  * Multi-Threaded application development
-
+* Multi-Threaded application development
 * Sockets:
   * Work managing multiple connections
   * Management of communication between processes
