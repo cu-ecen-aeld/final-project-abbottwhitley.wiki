@@ -28,11 +28,11 @@ This project will incorporate buildroot as the primary target build system
 # Previously Discussed Content
 ### Development and cross compilation of a custom Linux distribution using Buildroot
 ### System Programming Concepts
-* File I/O
+* AED Build scripts
+* File I/O (primarily managed by OpenCV)
 * Processes and Daemons
 * Inter-Process Communication (IPC) Mechanisms
-* Signals and Interrupts 
-* Threading & Synchronization
+* Signals and Threading 
 * Time related functions
 
 # New Content
