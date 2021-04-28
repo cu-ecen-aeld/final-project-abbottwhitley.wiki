@@ -3,7 +3,7 @@ This page provide's an overview of Julian's contribution to the AESD Final Proje
 
 # Video Outline
 
-See <TODO: insert link to video>
+[Google Drive Video Link](https://drive.google.com/file/d/1Xreme-n9IdcH0SuetxeZ1f99pEXCcmGw/view?usp=sharing)
 
 This video will discuss both the system level design as well as some detail specific aspects of the software application. 
 
