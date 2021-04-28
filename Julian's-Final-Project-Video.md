@@ -67,3 +67,11 @@ Below are some of the more challenging road blocks that were encountered through
 
 * SIGNALS
 * Time related functions
+
+# Future Work
+* Update file write functionality
+    * Video files are currently time stamped and closed properly, but there is safeguard for power outage 
+    * Write data to hard drive. Video feeds currently write to /tmp directory
+* Incorporate MQTT notifications. 
+    * MQTT functionality was tested in an isolated setup but wasn't incorporated in the final build
+
